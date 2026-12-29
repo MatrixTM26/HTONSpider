@@ -147,6 +147,6 @@ go build -o htonspider .
 
 ## Contact
 
-[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
+[CONTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
 
 <p align="center">Copyright &copy;2023-2026 MatrixTM26 &middot; All Rights Reserved</p>
