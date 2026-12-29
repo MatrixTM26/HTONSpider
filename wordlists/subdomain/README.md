@@ -7,3 +7,7 @@ Size vs. Hits comparison: <br>
 <img src="https://user-images.githubusercontent.com/16690056/229874953-3454208f-6ecc-4fbc-a973-5cd04bd6082d.png" data-canonical-src="https://user-images.githubusercontent.com/16690056/229874953-3454208f-6ecc-4fbc-a973-5cd04bd6082d.png" width="600"/>
 
 <img src="https://user-images.githubusercontent.com/16690056/229874921-68e5c347-2cf3-4d11-a0c8-bd2118f29261.png" data-canonical-src="https://user-images.githubusercontent.com/16690056/229874921-68e5c347-2cf3-4d11-a0c8-bd2118f29261.png" width="600"/>
+
+## Contact
+
+[COSTACT](mailto:anonymous.matrixtm26.dev@gmail.com)
